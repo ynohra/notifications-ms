@@ -248,5 +248,6 @@ MIT License
 
 👩‍💻 Autor
 
-Yasmin Nora
+Yasmin Nohra
+
 Estudante de Engenharia de Software
